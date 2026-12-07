@@ -171,6 +171,8 @@ together and exploring opportunities to contribute to
 
 <div align="center">
 
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mimanshu-maheshwari&theme=github-compact&hide_border=true&area=true&custom_title=The%20Commit%20Trail)](https://github.com/mimanshu-maheshwari)
+
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mimanshu-maheshwari&theme=github_dark" alt="Contribution Activity"/>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mimanshu-maheshwari&theme=github_dark" alt="Repositories per Language"/>
