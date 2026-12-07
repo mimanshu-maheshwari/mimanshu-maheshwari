@@ -159,9 +159,9 @@ together and exploring opportunities to contribute to
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mimanshu-maheshwari&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&show=prs_merged,prs_merged_percentage&title_color=58A6FF&icon_color=2EA043&bg_color=0D1117" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mimanshu-maheshwari&theme=github_dark" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mimanshu-maheshwari&layout=donut&theme=github_dark&hide_border=true&langs_count=6&title_color=58A6FF&bg_color=0D1117" alt="Most Used Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mimanshu-maheshwari&theme=github_dark" alt="Most Used Languages"/>
 
 <img width="80%" src="https://streak-stats.demolab.com/?user=mimanshu-maheshwari&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2EA043&fire=2EA043&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
 
@@ -169,7 +169,15 @@ together and exploring opportunities to contribute to
 
 ## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mimanshu-maheshwari&bg_color=0d1117&color=58a6ff&line=2ea043&point=c9d1d9&area=true&hide_border=true&custom_title=The%20Commit%20Trail)](https://github.com/mimanshu-maheshwari)
+<div align="center">
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mimanshu-maheshwari&theme=github_dark" alt="Contribution Activity"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mimanshu-maheshwari&theme=github_dark" alt="Repositories per Language"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mimanshu-maheshwari&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
+
+</div>
 
 ---
 
