@@ -153,7 +153,7 @@ together and exploring opportunities to contribute to
 
 ### Things I like experimenting with
 
-[![Experiments](https://skillicons.dev/icons?i=opencv,arduino,raspberrypi,ai&theme=dark)](https://skillicons.dev)
+[![Experiments](https://skillicons.dev/icons?i=arduino,raspberrypi,ai&theme=dark)](https://skillicons.dev)
 
 ---
 
