@@ -48,7 +48,7 @@ deep engineering experiments.
 
 ### 🏦 [wUSD Stablecoin Bridge](https://github.com/mimanshu-maheshwari/wusd-stablecoin-capstone)
 
-![Status](https://img.shields.io/badge/Status-In_Progress-E3B341?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Finished-E3B341?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
@@ -70,6 +70,8 @@ The project explores:
 
 > Because moving money across two different systems is
 > considerably harder than making two API calls.
+
+If you are interested in creating one do follow [this guide](https://mimanshu-maheshwari.github.io/wusd-blockchain-tutorial/).
 
 ### 🦀 [plutofilter-rs](https://github.com/mimanshu-maheshwari/plutofilter-rs)
 
